@@ -1,0 +1,221 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#6a11cb,#2575fc,#ff0080);
+    background-size:400% 400%;
+    animation:bgMove 12s ease infinite;
+    color:white;
+    overflow:hidden;
+}
+
+@keyframes bgMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.screen{
+    width:100vw;
+    height:100vh;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.hidden{
+    display:none;
+}
+
+.title{
+    font-size:70px;
+    margin-bottom:60px;
+    text-shadow:0 0 20px white;
+}
+
+/* Buttons */
+
+.mainButton{
+
+    width:260px;
+    height:70px;
+
+    border:none;
+    border-radius:18px;
+
+    font-size:28px;
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+    background:white;
+    color:black;
+
+    margin:10px;
+
+}
+
+.mainButton:hover{
+
+    transform:scale(1.08);
+
+}
+
+.backButton{
+
+    margin-top:40px;
+
+    width:170px;
+    height:55px;
+
+    border:none;
+
+    border-radius:15px;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.backButton:hover{
+
+    transform:scale(1.05);
+
+}
+
+/* Input */
+
+input{
+
+    width:350px;
+
+    height:55px;
+
+    border:none;
+
+    border-radius:15px;
+
+    font-size:20px;
+
+    padding-left:15px;
+
+    margin:20px;
+
+}
+
+/* Profiles */
+
+#profileContainer{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    gap:25px;
+
+    width:80%;
+
+    margin-top:30px;
+
+}
+
+.profile{
+
+    width:220px;
+
+    height:170px;
+
+    background:rgba(255,255,255,.18);
+
+    backdrop-filter:blur(10px);
+
+    border-radius:25px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:30px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+    box-shadow:0 0 20px rgba(0,0,0,.3);
+
+}
+
+.profile:hover{
+
+    transform:scale(1.08);
+
+    background:rgba(255,255,255,.3);
+
+}
+
+/* Song */
+
+.songCard{
+
+    width:420px;
+
+    height:220px;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,.2);
+
+    backdrop-filter:blur(12px);
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    box-shadow:0 0 25px rgba(0,0,0,.35);
+
+}
+
+.songCard:hover{
+
+    transform:scale(1.05);
+
+}
+
+.songCard h2{
+
+    font-size:38px;
+
+    margin-bottom:20px;
+
+}
+
+.songCard p{
+
+    font-size:24px;
+
+}

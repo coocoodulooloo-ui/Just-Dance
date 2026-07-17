@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dance Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= MAIN MENU ================= -->
+
+<div id="mainMenu" class="screen">
+
+    <h1 class="title">MY DANCE GAME</h1>
+
+    <button id="playBtn" class="mainButton">
+        PLAY
+    </button>
+
+</div>
+
+<!-- ================= PROFILE SCREEN ================= -->
+
+<div id="profileScreen" class="screen hidden">
+
+    <h1>Choose Your Dancer</h1>
+
+    <div id="profileContainer">
+
+        <!-- Profiles appear here -->
+
+    </div>
+
+    <button id="newProfileButton" class="mainButton">
+        + New Profile
+    </button>
+
+    <button id="backButton" class="backButton">
+        Back
+    </button>
+
+</div>
+
+<!-- ================= CREATE PROFILE ================= -->
+
+<div id="createProfileScreen" class="screen hidden">
+
+    <h1>Create Profile</h1>
+
+    <input
+        id="profileInput"
+        type="text"
+        maxlength="20"
+        placeholder="Profile Name">
+
+    <button id="createButton" class="mainButton">
+        Create
+    </button>
+
+    <button id="cancelCreate" class="backButton">
+        Cancel
+    </button>
+
+</div>
+
+<!-- ================= SONG SELECT ================= -->
+
+<div id="songScreen" class="screen hidden">
+
+    <h1>Song Select</h1>
+
+    <div class="songCard" id="endSong">
+
+        <h2>End of Beginning</h2>
+
+        <p>Difficulty: 🟢 Easy</p>
+
+    </div>
+
+    <button id="songsBack" class="backButton">
+        Back
+    </button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
